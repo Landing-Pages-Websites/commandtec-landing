@@ -152,6 +152,12 @@
       "source_url": "https://info.commandtec.net/",
       "verified": true,
       "note": "Authorized by atlas-task:4f565e18-6674-4f3e-8cb7-99c786f4f516 independent QA attempt1 (95/100 HARD_FAIL) comments 80b699f0-0605-4bc5-aa9f-36d152a8765f and 3d7148bc-3ebf-4401-87e3-13cb966067d2, with controller scope amendment eac17c30-01c5-4f64-b8db-1ae5705edb8f (Nov 2, 2026). Supersedes only the previous no-placement-change restriction for this card and the supplied em dash in its description; title, label, bullets, claims, and all other entries are unchanged."
+    },
+    {
+      "claim": "Hero copy update: eyebrow 'ISO 9001 · AS9100 · CMMI consultants'; H1 accent 'Consultants' (H1 reads 'ISO & CMMI Certification Consultants'); credibility line 'ISO 9001, 27001, 14001 and AS9100 consultants across industries. CMMI consulting and appraisals, all domains, levels 2-5. U.S.-based practitioners.'",
+      "source_url": "atlas-task:c7d43f9c-a2f9-41a4-b803-16ac46fddc20",
+      "verified": false,
+      "note": "Exact replacement copy supplied by atlas-task:c7d43f9c-a2f9-41a4-b803-16ac46fddc20 (Dec 10, 2026; Ad Health consultant keyword / ISO 9001 and AS9100 message match). Recorded as supplied task copy, not an independent first-party verification. Standards named are listed as consulting services in the live CCP offering and in the ISO 9001, 27001, 14001 and AS9100 entries above; no other copy changed."
     }
   ],
   "imagery": [
