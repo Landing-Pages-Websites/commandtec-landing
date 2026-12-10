@@ -23,9 +23,9 @@ export const CURRENT_YEAR = new Date().getFullYear();
 
 // ─── Hero ───────────────────────────────────────────────────────────────────
 export const HERO = {
-  eyebrow: "ISO & CMMI certification consulting",
+  eyebrow: "ISO 9001 · AS9100 · CMMI consultants",
   h1Lead: "ISO & CMMI Certification",
-  h1Accent: "Consulting",
+  h1Accent: "Consultants",
   subhead:
     "From gap analysis and documentation to staff training and independent audit or appraisal coordination, CommandTec manages your consulting engagement from start to finish.",
   proofLine: "20 years · 260+ commercial clients · never lost a client",
